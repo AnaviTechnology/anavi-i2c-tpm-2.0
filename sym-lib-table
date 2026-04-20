@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SLB9672XU20FW1523XTMA1") (type "KiCad") (uri "${KIPRJMOD}/lib/SLB9672XU20FW1523XTMA1.kicad_sym") (options "") (descr ""))
+	(lib (name "OPTIGA TPM SLB 9673 FW26") (type "KiCad") (uri "${KIPRJMOD}/lib/slb9673/OPTIGA TPM SLB 9673 FW26.kicad_sym") (options "") (descr ""))
+)
