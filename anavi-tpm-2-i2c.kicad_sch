@@ -1971,6 +1971,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 78.74) (xy 72.39 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4d65e5-8cfb-468e-8f43-3939f7a02c65")
+	)
+	(wire
+		(pts
 			(xy 60.96 39.37) (xy 73.66 39.37)
 		)
 		(stroke
@@ -2008,16 +2018,6 @@
 			(type default)
 		)
 		(uuid "4b348dfc-5325-4c48-9f00-feab7a4b7d1d")
-	)
-	(wire
-		(pts
-			(xy 88.9 78.74) (xy 92.71 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d47373d-fa79-4c17-9760-fc474d57fc1e")
 	)
 	(wire
 		(pts
@@ -2208,6 +2208,16 @@
 			(type default)
 		)
 		(uuid "b060d646-a0e2-453f-98c2-ac753b271906")
+	)
+	(wire
+		(pts
+			(xy 80.01 78.74) (xy 92.71 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b26657b5-13a3-4caf-a3f0-865cdc00f556")
 	)
 	(wire
 		(pts
@@ -2481,7 +2491,7 @@
 	)
 	(global_label "RST"
 		(shape input)
-		(at 88.9 78.74 180)
+		(at 64.77 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2491,7 +2501,7 @@
 		)
 		(uuid "f23c367c-97e9-4af5-a4c1-d99d01e45d05")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.4677 78.74 0)
+			(at 58.3377 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3873,6 +3883,85 @@
 			(project "anavi-tpm-2-i2c"
 				(path "/f0dfadcf-6926-49d8-add2-4875a0d9ac92"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 76.2 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cdf15237-2688-4f58-8569-37ec240e609b")
+		(property "Reference" "R3"
+			(at 76.2 82.296 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 76.2 84.836 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 76.2 76.962 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 76.2 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cce4d7a7-ba8c-46d0-9c57-364ecfa61d76")
+		)
+		(pin "2"
+			(uuid "1793f0a7-7eea-4ae9-99bc-3d069d9ecc0b")
+		)
+		(instances
+			(project "anavi-tpm-2-i2c"
+				(path "/f0dfadcf-6926-49d8-add2-4875a0d9ac92"
+					(reference "R3")
 					(unit 1)
 				)
 			)

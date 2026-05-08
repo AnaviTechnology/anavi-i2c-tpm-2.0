@@ -536,7 +536,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "plots/anavi-i2c-tpm-2-10/",
+      "plot": "plots/anavi-i2c-tpm-2-11/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -668,7 +668,7 @@
         "uuid": "f0dfadcf-6926-49d8-add2-4875a0d9ac92"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R3",
     "variants": []
   },
   "sheets": [
